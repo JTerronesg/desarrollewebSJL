@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Formulario de inscripción al curso de capacitación:</h1>
+    <form action="procesar.php" method="post">
+
+        Nombres: <input type="text" required><br>
+        Apellidos: <input type="text" required><br>
+        Fecha Nacimiento: <input type="date"><br>
+        Correo electrónico: <input type="email">
+        <hr>
+        Género: <br>
+        <input type="radio" name="genero">Masculino
+        <input type="radio" name="genero">Femenino<br>
+
+        Nivel de estudio: <br>
+        <input type="checkbox" name="nivel">PRIMARIA
+        <input type="checkbox" name="nivel">SECUNDARIA
+        <input type="checkbox" name="nivel">CETPRO
+        <input type="checkbox" name="nivel">INSTITUTO
+        <input type="checkbox" name="nivel">UNIVERSIDAD <br>
+
+        <hr>
+        Seleccione el curso a capacitarse: <br>
+        <select name="curso">
+            <option value="Java">Java</option>
+            <option value="HTML">HTML</option>
+            <option value="Word">Word</option>
+            <option value="Excel">Excel</option>
+        </select>
+        <br>
+        Turno: <br>
+        <input type="radio" name="turno"> Tarde
+        <input type="radio" name="turno"> Mañana
+        <input type="radio" name="turno"> Noche
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Restaurar">
+    
+
+        
+
+
+        
+
+
+
+    </form>
+</body>
+</html>
